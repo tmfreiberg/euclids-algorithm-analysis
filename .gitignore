@@ -83,3 +83,7 @@ desktop.ini
 # stay here, at the end, though the Quarto block above covers both.
 /.quarto/
 **/*.quarto_ipynb
+
+# ---- Scratch ----
+# Agents write commit messages and other scratch files here.
+tmp/
