@@ -19,8 +19,9 @@ suite, the precomputed data and figures, and the sources for that book.
 
 Install it with **pip** — `pip install -e .` for the library, `-e ".[dev]"` to
 add the test and lint tools (pytest, ruff, mypy), or `-e ".[dev,docs]"` to also
-pull the notebook tools that build the book. A **conda** `environment.yml` is
-also provided (and bundles Quarto). See [Installation](#installation) below.
+add the Jupyter kernel that Quarto uses to run the book's code. A **conda**
+`environment.yml` is also provided (and bundles Quarto). See
+[Installation](#installation) below.
 
 ## What's here
 
