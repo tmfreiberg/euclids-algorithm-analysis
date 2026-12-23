@@ -93,4 +93,4 @@ or animation (needs `matplotlib`), with kinds `porter-error`, `porter-sign`,
 ---
 
 For the mathematics behind any of this, see the
-[book](https://tmfreiberg.github.io/euclids_algorithm_analysis/).
+[book](https://tmfreiberg.github.io/euclids-algorithm-analysis/).
